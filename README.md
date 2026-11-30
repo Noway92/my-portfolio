@@ -32,6 +32,8 @@ Les grimpeurs (tenue, côté, rythme) se configurent dans le tableau `CLIMBERS` 
 Le grimpeur accélère quand on scrolle, suit le thème clair/sombre et reste figé si `prefers-reduced-motion` est activé.
 Pour le retirer, supprimer `<ClimbingBackground />` dans `src/app/page.jsx`.
 
+`src/app/icon.svg` fournit le favicon du site (icône de grimpeur en escalade, automatiquement pris en charge par Next.js).
+
 ## 📦 Scripts
 
 - `npm run dev` - Lancer en mode développement

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="rounded">
+      <rect width="64" height="64" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- Background -->
+    <rect width="64" height="64" fill="#0f172a" />
+
+    <!-- Rock cliff on the right -->
+    <path d="M39 64 L41 52 L45 39 L45 26 L50 12 L55 0 L64 0 L64 64 Z" fill="#334155" />
+    <path d="M39 64 L41 52 L45 39 L45 26 L50 12 L55 0 L58 0 L53 13 L48 26 L48 39 L44 52 L42 64 Z" fill="#475569" />
+
+    <!-- Climbing holds -->
+    <circle cx="49" cy="12" r="2.7" fill="#14b8a6" />
+    <circle cx="45" cy="26" r="2.5" fill="#f97316" />
+    <circle cx="44" cy="39" r="2.5" fill="#14b8a6" />
+    <circle cx="40" cy="56" r="2.5" fill="#f97316" />
+
+    <!-- Climbing rope -->
+    <path d="M20 39 Q11 50 11 64" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" />
+
+    <!-- Climber -->
+    <g fill="#f5bf18" stroke="#f5bf18" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Head -->
+      <circle cx="27" cy="14" r="5" stroke="none" />
+      <!-- Torso -->
+      <path d="M28 23 L20 38" stroke-width="6.5" fill="none" />
+      <!-- Reaching arm (high) -->
+      <path d="M28 23 L38 15 L48 12" stroke-width="4.2" fill="none" />
+      <!-- Bent arm (mid) -->
+      <path d="M26 25 L35 29 L44 26" stroke-width="4.2" fill="none" />
+      <!-- High bent leg -->
+      <path d="M21 38 L34 34 L43 39" stroke-width="4.6" fill="none" />
+      <!-- Extended lower leg -->
+      <path d="M19 39 L27 50 L39 56" stroke-width="4.6" fill="none" />
+    </g>
+  </g>
+</svg>

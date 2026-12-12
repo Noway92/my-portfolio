@@ -21,7 +21,7 @@ const skills = [
   { name: "Hugging Face", category: "datascience" },
   { name: "Kaggle", category: "datascience" },
   { name: "MCP Server", category: "datascience" },
-  { name: "LangChain/LanGraph", category: "datascience" },
+  { name: "LangChain/LangGraph", category: "datascience" },
   { name: "OpenCode", category: "datascience" },
   { name: "LangFuse", category: "datascience" },
   { name: "Ollama", category: "datascience" },
